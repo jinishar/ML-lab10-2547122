@@ -1,0 +1,8 @@
+name,hidden_neurons,activation,learning_rate,epochs,final_loss,accuracy
+LR=0.01,4,relu,0.01,500,0.01466,1.0
+LR=0.1,4,relu,0.1,500,0.00074,1.0
+LR=1.0,4,relu,1.0,500,0.47739,0.75
+Tanh,4,tanh,0.1,500,0.0009,1.0
+2 neurons,2,relu,0.1,500,0.34661,0.75
+16 neurons,16,relu,0.1,500,4e-05,1.0
+50 epochs,4,relu,0.1,50,0.04228,1.0
